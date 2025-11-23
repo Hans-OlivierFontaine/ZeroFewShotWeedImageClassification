@@ -1,0 +1,9 @@
+setup:
+  folders_dir: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/weed_dataset2"
+  input_height: 512
+  input_width: 512
+  input_chans: 3
+  normalize: true
+  compress: true
+  output_file: './WPD2.npz'
+  max_per_class: 40

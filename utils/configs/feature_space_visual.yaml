@@ -1,0 +1,10 @@
+config:
+  # root: "C://Users/fontaineha/OneDrive - AGR-AGR/Documents/TestDataset"
+  # root: "C:/Users/fontaineha/Downloads/images_evaluation/images_evaluation"
+  root: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/weed_dataset/14j"
+  output: "./feature_space_visualizer_weeds_d11.png"
+  transform_width: 224
+  transform_height: 224
+  model: 0
+  # model: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/mastershans/models/resnet.hdf5"
+

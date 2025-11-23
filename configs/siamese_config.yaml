@@ -1,0 +1,65 @@
+output_dir: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/static_output/"
+setup:
+  loss: "contrastive-pluri-margin"
+  batch-size: 4
+  shots: 10
+  data_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2_8w10s"
+  test_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2_8w10s"
+  epochs: 2
+  learning_rate: 0.1
+  momentum: 0.9
+  img_size: 1280
+  # pretrained: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/mastershans/models/WPN.pt"
+  # pretrained: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WPN_untrained.pt"
+  pretrained: 0
+  model_type: FCN
+  convert: 0
+  margin: 5
+  families:
+    GASCI: Asteraceae
+    TAROF: Asteraceae
+    AMBEL: Asteraceae
+    PANCA: Poaceae
+    DIGSA: Poaceae
+    POLPE: Polygonaceae
+    POLCO: Polygonaceae
+    BRSRA: Brassicaceae
+    EMPTY: Empty
+  genres:
+    GASCI: 0
+    TAROF: 0
+    AMBEL: 0
+    PANCA: 0
+    DIGSA: 0
+    POLPE: 0
+    POLCO: 0
+    BRSRA: 0
+    EMPTY: 0
+  margins:
+    EMPTY: 10
+    SAME_CLASS: 2
+    DIFFERENT_CLASS: 5
+  references: "../../../data/reference_points"
+  train_feature_extractor: false
+  factors: [0.5, 0.5]
+  verbose: 0
+  validate: 0
+  early_stop_metric: "train_loss"
+ref:
+  data_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2_8w10s/train"
+  references: "../../../data/reference_points"
+  img_size: 1280
+  batch-size: 1
+  loss: "contrastive"
+  convert: 0
+eval:
+  eval: 1
+  model: "best"
+  loss: "contrastive"
+  data_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2/"
+  metric: "Euclidian"
+  method: "average"
+  cm_dir: "./"
+  train_feature_extractor: false
+  img_size: 1280
+  convert: false

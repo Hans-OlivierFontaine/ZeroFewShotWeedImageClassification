@@ -1,0 +1,16 @@
+config:
+  npy_file_path: "../../../data/dataset_d16.npz"
+  data_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/weed_dataset/d16"
+  batch_size: 4
+  classes_per_set: 3
+  samples_per_class: 2
+  epochs: 100
+  num_channels: 3
+  lr: 1e-3
+  fce: true
+  weight_decay: 0
+  keep_prob: 0.0
+  train_batches: 10
+  val_batches: 5
+  test_batches: 5
+  require_compile: false

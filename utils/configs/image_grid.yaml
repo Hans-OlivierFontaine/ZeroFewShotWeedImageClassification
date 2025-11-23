@@ -1,0 +1,7 @@
+setup:
+  folders_dir: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/weed_dataset/d16"
+  input_height: 1000
+  input_width: 1000
+  input_chans: 3
+  output_file: './image_grid.png'
+  max_per_class: 10

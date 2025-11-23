@@ -1,0 +1,24 @@
+output_dir: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/static_output/"
+configs:
+  epochs: 5
+  lr: 0.01
+  momentum: 0.9
+  loss: "contrastive"
+  root: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2_nk"
+  data_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2_nk"
+  nb_class_vis: 6
+  batch_size: 4
+  img_size: 1280
+  model_type: FCN
+  validate: false
+  convert: false
+eval:
+  eval: 1
+  loss: "contrastive"
+  data_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2_nk"
+  metric: "Euclidian"
+  method: "average"
+  cm_dir: "./"
+  train_feature_extractor: false
+  img_size: 1280
+  convert: false

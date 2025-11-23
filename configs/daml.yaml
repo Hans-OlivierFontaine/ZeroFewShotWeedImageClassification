@@ -1,0 +1,5 @@
+config:
+  n_inner_loop: 5
+  lr: 1e-2
+  output_file: "./daml-graph.png"
+  alpha: 3e-2

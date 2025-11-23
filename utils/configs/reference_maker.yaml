@@ -1,0 +1,9 @@
+eval:
+  loss: "triplet"
+  data_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2_8w10s/"
+  # state_dict: "../../../../models/resnet50_cotton.pt"
+  state_dict: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/mastershans/models/WPN_best_siamese_8w10s.pt"
+  pretrained: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/mastershans/models/WPN_best_siamese_8w10s.pt"
+  train_feature_extractor: false
+  img_size: 224
+  convert: false

@@ -1,0 +1,13 @@
+setup:
+  output_dir: "./"
+  fov_v: 56
+  fov_h: 90
+  distance: 200
+  angle_horizontal: 0.0
+  angle_vertical: 0.0
+  focal_length: 3.6
+  sensor_width: 5.76
+  image_width: 3840
+  save: true
+  verbose: false
+  camera: "Nexigo N950P"

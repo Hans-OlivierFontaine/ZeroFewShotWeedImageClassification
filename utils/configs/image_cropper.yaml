@@ -1,0 +1,7 @@
+setup:
+  data_root: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/weed_dataset2_uncut"
+  x_min: 0.22
+  x_max: 0.8
+  y_min: 0
+  y_max: 1
+  workers: 10

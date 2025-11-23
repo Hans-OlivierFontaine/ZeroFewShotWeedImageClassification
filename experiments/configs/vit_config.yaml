@@ -1,0 +1,5 @@
+data_location: "/home/fontaineha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/BBCH2_txt"
+img_size: 1280
+epochs: 100
+output_dir: "/home/fontaineha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/vit_experiment2.csv"
+batch_size: 32

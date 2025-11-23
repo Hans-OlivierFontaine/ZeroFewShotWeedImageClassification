@@ -1,0 +1,12 @@
+setup:
+  output_dir: "./"
+  fov_v: 52.7
+  fov_h: 67.5
+  distance: 200
+  angle_horizontal: 0.0
+  angle_vertical: 0.0
+  focal_length: 3.5
+  sensor_width: 4.7
+  image_width: 4160
+  save: true
+  verbose: false

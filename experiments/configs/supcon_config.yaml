@@ -1,0 +1,17 @@
+seed: 42
+model_name: 'vit'
+img_size: 640
+scheduler: 'CosineAnnealingLR'
+T_max: 10
+lr: 1e-5
+min_lr: 1e-6
+batch_size: 16
+weight_decay: 1e-6
+num_epochs: 100
+embedding_size: 512
+n_fold: 5
+n_accumulate: 4
+temperature: 0.1
+train_dir: "/home/fontaineha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/WeedPhenologicalDatasetV3_nk/BBCH2/train/"
+test_dir: "/home/fontaineha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/WeedPhenologicalDatasetV3_nk/BBCH2/val/"
+output_dir: "/home/fontaineha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/static_output_supcon/output.png"

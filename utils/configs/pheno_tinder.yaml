@@ -1,0 +1,12 @@
+setup:
+  folders_dir: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2_8w5s"
+  associations:
+    GASCI: Asteraceae
+    TAROF: Asteraceae
+    AMBEL: Asteraceae
+    PANCA: Poaceae
+    DIGSA: Poaceae
+    POLPE: Polygonaceae
+    POLCO: Polygonaceae
+    BRSRA: Brassicaceae
+    EMPTY: Empty

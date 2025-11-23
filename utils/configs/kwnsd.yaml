@@ -1,0 +1,3 @@
+setup:
+  src: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2"
+  n-shot: 1

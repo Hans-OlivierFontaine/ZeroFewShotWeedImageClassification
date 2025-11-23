@@ -1,0 +1,12 @@
+eval:
+  loss: "triplet"
+  data_location: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/data/WeedPhenologicalDataset2/"
+  state_dict: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/mastershans/models/WPN_best_siamese_8w10s.pt"
+  pretrained: "C:/Users/fontaineha/OneDrive - AGR-AGR/Documents/mastershans/models/WPN_best_siamese_8w10s.pt"
+  references: "../../../../data/reference_points/sub_wpd2_8w10s"
+  method: "average"
+  metric: "Euclidian"
+  cm_dir: "./"
+  train_feature_extractor: false
+  img_size: 224
+  convert: false

@@ -1,0 +1,11 @@
+setup:
+  image_dir: "./"
+  label_file: "./"
+  classes: 5
+  input_height: 224
+  input_width: 224
+  input_chans: 3
+  normalize: true
+  one_hot: true
+  compress: true
+  output_file: 'dataset.npz'

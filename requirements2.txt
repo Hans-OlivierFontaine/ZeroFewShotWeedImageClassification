@@ -1,0 +1,219 @@
+absl-py==1.4.0
+albumentations==1.3.0
+antlr4-python3-runtime==4.9.3
+anyio==3.6.2
+appdirs==1.4.4
+argon2-cffi==21.3.0
+argon2-cffi-bindings==21.2.0
+arrow==1.2.3
+asttokens==2.2.1
+attrs==22.2.0
+backcall==0.2.0
+beautifulsoup4==4.11.2
+bleach==6.0.0
+blis==0.7.9
+brotlipy==0.7.0
+cachetools==5.3.0
+catalogue==2.0.8
+certifi @ file:///C:/b/abs_85o_6fm0se/croot/certifi_1671487778835/work/certifi
+cffi @ file:///C:/b/abs_49n3v2hyhr/croot/cffi_1670423218144/work
+chardet==5.1.0
+charset-normalizer==3.0.1
+click==8.1.3
+cloudpickle @ file:///C:/b/abs_3796yxesic/croot/cloudpickle_1683040098851/work
+colorama @ file:///C:/b/abs_a9ozq0l032/croot/colorama_1672387194846/work
+comet-ml==3.32.0
+comm==0.1.2
+confection==0.0.4
+configobj==5.0.8
+contourpy==1.0.7
+cryptography @ file:///C:/b/abs_8ecplyc3n2/croot/cryptography_1677533105000/work
+cycler @ file:///tmp/build/80754af9/cycler_1637851556182/work
+cymem==2.0.7
+cytoolz @ file:///C:/b/abs_61m9vzb4qh/croot/cytoolz_1667465938275/work
+dask @ file:///C:/b/abs_59fkcimley/croot/dask-core_1683065223377/work
+debugpy==1.6.6
+decorator==5.1.1
+defusedxml==0.7.1
+docker-pycreds==0.4.0
+docopt==0.6.2
+dulwich==0.21.2
+einops==0.6.1
+Equation==1.2.1
+everett==3.1.0
+executing==1.2.0
+fastai==2.7.10
+fastcore==1.5.27
+fastdownload==0.0.7
+fastjsonschema==2.16.2
+fastprogress==1.0.3
+fonttools==4.38.0
+fqdn==1.5.1
+fsspec @ file:///C:/b/abs_f9arcwflp9/croot/fsspec_1682526006955/work
+gitdb==4.0.10
+GitPython==3.1.30
+google-auth==2.16.0
+google-auth-oauthlib==0.4.6
+graphviz==0.20.1
+grpcio==1.51.1
+hydra-core==1.3.1
+idna @ file:///C:/b/abs_bdhbebrioa/croot/idna_1666125572046/work
+imagecodecs @ file:///C:/b/abs_f0cr12h73p/croot/imagecodecs_1677576746499/work
+imageio @ file:///C:/b/abs_27kq2gy1us/croot/imageio_1677879918708/work
+imgaug @ file:///tmp/build/80754af9/imgaug_1605226543559/work
+importlib-metadata @ file:///C:/b/abs_20ndzb2j6v/croot/importlib-metadata_1678997085534/work
+importlib-resources @ file:///tmp/build/80754af9/importlib_resources_1625135880749/work
+ipykernel==6.21.1
+ipython==8.9.0
+ipython-genutils==0.2.0
+ipywidgets==8.0.4
+isoduration==20.11.0
+jedi==0.18.2
+Jinja2==3.1.2
+joblib==1.2.0
+jsonpointer==2.3
+jsonschema==4.17.3
+jupyter==1.0.0
+jupyter-console==6.4.4
+jupyter-events==0.6.3
+jupyter_client==8.0.2
+jupyter_core==5.2.0
+jupyter_server==2.2.1
+jupyter_server_terminals==0.4.4
+jupyterlab-pygments==0.2.2
+jupyterlab-widgets==3.0.5
+kiwisolver @ file:///C:/b/abs_88mdhvtahm/croot/kiwisolver_1672387921783/work
+langcodes==3.3.0
+llvmlite==0.40.0
+locket @ file:///C:/ci/locket_1652904031364/work
+Markdown==3.4.1
+MarkupSafe==2.1.2
+matplotlib @ file:///C:/b/abs_49b2acwxd4/croot/matplotlib-suite_1679593486357/work
+matplotlib-inline==0.1.6
+mistune==2.0.5
+mkl-fft==1.3.6
+mkl-random @ file:///C:/Users/dev-admin/mkl/mkl_random_1682977971003/work
+mkl-service==2.4.0
+munkres==1.1.4
+murmurhash==1.0.9
+nbclassic==0.5.1
+nbclient==0.7.2
+nbconvert==7.2.9
+nbformat==5.7.3
+nest-asyncio==1.5.6
+networkx==3.0
+notebook==6.5.2
+notebook_shim==0.2.2
+numba==0.57.0
+numpy @ file:///C:/Users/dev-admin/mkl/numpy_and_numpy_base_1682982345978/work
+oauthlib==3.2.2
+omegaconf==2.3.0
+opencv-python==4.7.0.68
+packaging @ file:///C:/b/abs_ed_kb9w6g4/croot/packaging_1678965418855/work
+pandas==1.5.3
+pandocfilters==1.5.0
+parso==0.8.3
+partd @ file:///opt/conda/conda-bld/partd_1647245470509/work
+pathtools==0.1.2
+pathy==0.10.1
+pertchart==0.5.1
+pickleshare==0.7.5
+Pillow==9.4.0
+pipreqs==0.4.13
+platformdirs==3.0.0
+pooch @ file:///tmp/build/80754af9/pooch_1623324770023/work
+preshed==3.0.8
+prometheus-client==0.16.0
+prompt-toolkit==3.0.36
+protobuf==3.20.3
+psutil==5.9.4
+pure-eval==0.2.2
+pyasn1==0.4.8
+pyasn1-modules==0.2.8
+pycparser @ file:///tmp/build/80754af9/pycparser_1636541352034/work
+pydantic==1.10.4
+Pygments==2.14.0
+pynndescent==0.5.10
+pyOpenSSL @ file:///C:/b/abs_552w85x1jz/croot/pyopenssl_1677607703691/work
+pyparsing @ file:///C:/Users/BUILDE~1/AppData/Local/Temp/abs_7f_7lba6rl/croots/recipe/pyparsing_1661452540662/work
+pyrsistent==0.19.3
+PySocks @ file:///C:/ci/pysocks_1605307512533/work
+python-box==6.1.0
+python-dateutil @ file:///tmp/build/80754af9/python-dateutil_1626374649649/work
+python-json-logger==2.0.4
+pytz==2022.7.1
+PyWavelets @ file:///C:/b/abs_a8r4b1511a/croot/pywavelets_1670425185881/work
+pywin32==305
+pywinpty==2.0.10
+PyYAML==6.0
+pyzmq==25.0.0
+qtconsole==5.4.0
+QtPy==2.3.0
+qudida==0.0.4
+requests @ file:///C:/b/abs_41owkd5ymz/croot/requests_1682607524657/work
+requests-oauthlib==1.3.1
+requests-toolbelt==0.10.1
+rfc3339-validator==0.1.4
+rfc3986-validator==0.1.1
+rsa==4.9
+scikit-image @ file:///C:/b/abs_63r0vmx78u/croot/scikit-image_1669241746873/work
+scikit-learn==1.2.0
+scipy==1.10.1
+seaborn==0.12.2
+semantic-version==2.10.0
+Send2Trash==1.8.0
+sentry-sdk==1.15.0
+setproctitle==1.3.2
+shapely @ file:///C:/b/abs_e8n_rzfcjr/croot/shapely_1680636303476/work
+simplejson==3.18.3
+six @ file:///tmp/build/80754af9/six_1644875935023/work
+smart-open==6.3.0
+smmap==5.0.0
+sniffio==1.3.0
+soupsieve==2.3.2.post1
+spacy==3.5.0
+spacy-legacy==3.0.12
+spacy-loggers==1.0.4
+split-folders==0.5.1
+srsly==2.4.5
+stack-data==0.6.2
+tensorboard==2.11.2
+tensorboard-data-server==0.6.1
+tensorboard-plugin-wit==1.8.1
+terminado==0.17.1
+Theano==1.0.5
+thinc==8.1.7
+thop==0.1.1.post2209072238
+threadpoolctl==3.1.0
+tifffile==2022.10.10
+tinycss2==1.2.1
+tk==0.1.0
+toolz @ file:///C:/b/abs_cfvk6rc40d/croot/toolz_1667464080130/work
+torch==1.13.1+cu117
+torchaudio==0.13.1+cu117
+torchsummary==1.5.1
+torchvision==0.14.1+cu117
+tornado==6.2
+tqdm==4.64.1
+traitlets==5.9.0
+typer==0.7.0
+typing_extensions==4.4.0
+ultralytics==8.0.58
+umap-learn==0.5.3
+uri-template==1.2.0
+urllib3 @ file:///C:/b/abs_3ce53vrdcr/croot/urllib3_1680254693505/work
+vit-pytorch==1.2.2
+wandb==0.14.0
+wasabi==1.1.1
+wcwidth==0.2.6
+webcolors==1.12
+webencodings==0.5.1
+websocket-client==1.3.3
+Werkzeug==2.2.2
+widgetsnbextension==4.0.5
+win-inet-pton @ file:///C:/ci/win_inet_pton_1605306162074/work
+wincertstore==0.2
+wrapt==1.14.1
+wurlitzer==3.0.3
+yarg==0.1.9
+zipp==3.12.0

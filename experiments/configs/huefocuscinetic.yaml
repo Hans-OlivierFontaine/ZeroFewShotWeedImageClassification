@@ -1,0 +1,9 @@
+data_location: "/home/fontaine_ha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/WeedPhenologicalDatasetV3_nk/BBCH4/val/"
+test_location: "/home/fontaine_ha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/WeedPhenologicalDatasetV3_nk/BBCH4/train/"
+img_size: 1280
+epochs: 1
+batch_size: 1
+lr: 0.001
+model: "resnet"
+patience: 25
+output_dir: "/home/fontaine_ha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/static_output_kinetic/"

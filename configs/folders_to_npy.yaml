@@ -1,0 +1,9 @@
+setup:
+  folders_dir: "C:/Users/fontaineha/Downloads/archive/CottonWeedID15"
+  input_height: 224
+  input_width: 224
+  input_chans: 3
+  normalize: true
+  compress: true
+  output_file: './dataset_cotton_weed_60.npz'
+  max_per_class: 60

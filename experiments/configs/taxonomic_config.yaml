@@ -1,0 +1,59 @@
+output_dir: "/home/fontaine_ha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/static_output_taxon/"
+setup:
+  loss: "taxonomic"
+  shuffle: false
+  shots: 20
+  batch-size: 4
+  data_location: "/home/fontaine_ha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/WeedPhenologicalDatasetV3_nk/BBCH4/"
+  test_location: "/home/fontaine_ha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/WeedPhenologicalDatasetV3_nk/BBCH4/test/"
+  epochs: 500
+  learning_rate: 0.00001
+  momentum: 0.9
+  img_size: 1280
+  pretrained: 0
+  model_type: ViT
+  early_stopping: 500
+  patience: 200
+  convert: 0
+  margin: 5
+  wandb: false
+  families:
+    AMARE: Amaranthaceae
+    AMATU: Amaranthaceae
+    CHEAL: Amaranthaceae
+    ECHCG: Poaceae
+    SETFA: Poaceae
+  genres:
+    AMARE: 0
+    AMATU: 0
+    CHEAL: 1
+    ECHCG: 0
+    SETFA: 0
+  margins:
+    EMPTY: 10
+    SAME_FAMILY_AND_GENRE: 2
+    SAME_FAMILY_DIFFERENT_GENRE: 4
+    DIFFERENT_FAMILY: 8
+  train_feature_extractor: true
+  type: "cls"
+  factors: [0.5, 0.5]
+  verbose: 0
+  validate: 0
+  early_stop_metric: "train_loss"
+ref:
+  data_location: "/home/fontaine_ha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/WeedPhenologicalDatasetV3_nk/BBCH4/train/"
+  img_size: 1280
+  batch-size: 1
+  loss: "contrastive"
+  convert: 0
+eval:
+  eval: 1
+  model: "best"
+  loss: "contrastive"
+  data_location: "/home/fontaine_ha/shares/data/PlateformeHP/LORD/PROJETS_EN_COURS/Projet_Weed_Sentinel/data/WeedPhenologicalDatasetV3_nk/BBCH4/test/"
+  metric: "EffectiveEuclidian"
+  method: "average"
+  cm_dir: "./"
+  train_feature_extractor: false
+  img_size: 1280
+  convert: false
